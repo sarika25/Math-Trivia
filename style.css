@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poetsen One", sans-serif;
+}
+
+body{
+    background-color: rgb(51, 133, 114);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container{
+    width: 90%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3vh;
+}
+
+h1{
+    background-color: aliceblue;
+    width: clamp(120px, 25vw, 200px);
+    height: clamp(120px, 25vw, 200px);
+    font-size: clamp(30px, 6vw, 50px);
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1vh;
+}
+
+.score {
+    font-size: clamp(16px, 3vw, 25px);
+    color: white;
+    margin-bottom: 1vh;
+}
+
+.question{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(30px, 8vw, 70px);
+    margin-bottom: 1vh;
+    font-variant-numeric: tabular-nums;
+}
+
+
+.question span {
+    margin: 0 6px;
+}
+
+#firstNum,
+#secondNum,
+#operators{
+    display: inline-block;
+    min-width: 1ch;
+    text-align: center;
+}
+
+.answer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.answer input {
+    /* display: block; */
+    /* margin: 0 auto; */
+    width: 100%;
+    height: clamp(60px, 10vh, 100px);
+    max-width: 400px;
+    background-color: rgb(7, 80, 63);
+    border: 2px solid rgba(0, 0, 0, 0.669);
+    border-radius: 10px;
+    font-size: clamp(20px, 5vw, 35px);
+    text-align: center;
+    outline: none;
+    margin-bottom: 1vh;
+}
+
+.answer input:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: #333
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 1vh;
+}
+
+button {
+    width: clamp(90px, 25vw, 120px);
+    height: 40px;
+    border-radius: 5px;
+    /* border: none; */
+    font-size: clamp(14px, 3vw, 20px);
+    margin-left: 20px;
+}
+
+button:hover{
+    cursor: pointer;
+    box-shadow: 3px 3px 5px rgb(11, 11, 11);
+}
+
+.result{
+    font-size: clamp(20px, 5vw, 30px);
+    margin-bottom: 1vh;
+}
+
+/* ✅ Correct animation */
+.correct {
+    color: rgb(4, 48, 38);
+    animation: pop 0.4s ease;
+}
+
+/* ✅ Wrong animation */
+.wrong {
+    color: #fa0202;
+    animation: shake 0.4s ease;
+}
+
+/* Pop animation */
+@keyframes pop {
+    0%   { transform: scale(0.8); }
+    50%  { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Shake animation */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+    100% { transform: translateX(0); }
+}

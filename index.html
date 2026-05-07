@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math-Trivia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Math Trivia</h1>
+        
+        <div class="score">
+        Score: <span id="score">0</span> / <span id="total">0</span>
+        </div>
+
+        <div class="question">
+            <span>What</span>
+            <span>is</span>
+            <span id="firstNum">3</span>
+            <span id="operators">*</span>
+            <span id="secondNum">4</span>
+            <span>=</span>
+            <span>?</span>
+        </div>
+
+        <div class="answer">
+            <input type="text" inputmode="numeric" pattern="[0-9]*" id="enter" placeholder="Enter your answer...">
+        </div>
+
+        <div class="buttons">
+            <button type="submit" id="Submit">Submit</button>
+            <button type="submit" id="Next">Next</button>
+        </div>
+
+        <div class="result"></div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
